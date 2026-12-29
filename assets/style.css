@@ -113,6 +113,7 @@ h3 { font-size: var(--step-1); margin-top: 1.6em; }
 p { margin: 0; }
 .prose ul, .prose ol { padding-left: 1.25em; margin-block: 0; }
 .prose li + li { margin-top: 0.4em; }
+.prose h2 + ul { margin-top: 0.6em; }
 
 .eyebrow {
   font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase;
